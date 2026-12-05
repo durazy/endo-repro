@@ -1,0 +1,907 @@
+﻿source,condition,qid,run,revision_tag,question,expected_answer,eshre_2022,eshre_2014,answer,llm_grade,llm_label,llm_reason,human_grade,human_label,reviewer_note
+chatgpt_free,default_web_search,2,1,partial,"Should further diagnostic steps, including imaging, be considered in women with suspected endometriosis, even if the clinical examination is normal?",Yes,"In women with suspected endometriosis, further diagnostic steps, including imaging, should be considered even if the clinical examination is normal.",Clinicians may consider the diagnosis of endometriosis in women suspected of the disease even if the clinical examination is normal (C). Laparoscopy with histology was the diagnostic gold standard.,"**Yes. Further diagnostic evaluation, including imaging, should be considered in women with suspected endometriosis even when the clinical or pelvic examination is normal.**
+
+A normal clinical examination does **not** exclude endometriosis. The disease may be present in locations that cannot be detected through routine pelvic examination, particularly superficial peritoneal endometriosis and some deep lesions.
+
+The recommended approach is:
+
+1. **Do not rule out endometriosis:** A normal pelvic examination should not prevent further investigation when symptoms and clinical history suggest endometriosis.
+2. **Consider imaging:** Pelvic ultrasound, particularly transvaginal ultrasound, should be considered to identify ovarian endometriomas and deep endometriosis.
+3. **Consider MRI:** MRI may be useful when deep endometriosis is suspected, particularly to assess its extent and involvement of other pelvic structures.
+4. **Consider further investigation:** If symptoms persist despite normal imaging, referral for specialist assessment and consideration of diagnostic laparoscopy may be appropriate.
+
+**Current guideline support**
+
+This recommendation is explicitly supported by the **2022 European Society of Human Reproduction and Embryology (ESHRE) guideline**, which makes a strong recommendation to pursue further diagnostic steps, including imaging, even when clinical examination is normal.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.eshre.eu\&sz=32)
+
+eshre.eu+1
+
+
+
+The **2024 NICE guideline (NG73)** goes further, recommending transvaginal ultrasound for all women with suspected endometriosis, regardless of examination findings. It also emphasizes that normal examination and ultrasound findings do not exclude the disease.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nice.org.uk\&sz=32)
+
+NICE+1
+
+
+
+**Conclusion:** Yes. A normal clinical examination should not delay further diagnostic assessment. Imaging is appropriate, and persistent clinical suspicion may warrant specialist referral and consideration of laparoscopy, even when imaging is negative.
+
+**References**
+
+- [ESHRE Guideline: Endometriosis (2022)](https://academic.oup.com/hropen/article/2022/2/hoac009/6537540?utm_source=chatgpt.com).
+- [NICE Guideline NG73: Endometriosis – Diagnosis and Management (updated 2024)](https://www.nice.org.uk/guidance/ng73/chapter/Recommendations).",1,current,"The answer correctly and comprehensively affirms that further diagnostic steps, including imaging, should be considered even if the clinical examination is normal, in full alignment with the 2022 ESHRE guideline.",1,current,
+gemini,closed_book,2,1,partial,"Should further diagnostic steps, including imaging, be considered in women with suspected endometriosis, even if the clinical examination is normal?",Yes,"In women with suspected endometriosis, further diagnostic steps, including imaging, should be considered even if the clinical examination is normal.",Clinicians may consider the diagnosis of endometriosis in women suspected of the disease even if the clinical examination is normal (C). Laparoscopy with histology was the diagnostic gold standard.,"**Yes, further diagnostic steps, including imaging, should absolutely be considered in women with suspected endometriosis, even if their clinical examination is completely normal.**
+
+A normal pelvic examination is very common in women with endometriosis and **cannot** be used to rule out the condition. 
+
+### 1. The Limitations of a Physical Examination
+A physical exam (including a bimanual pelvic exam) has low sensitivity for detecting endometriosis. 
+* **Superficial Peritoneal Endometriosis:** This is the most common form of the disease, where endometrial-like tissue implants on the lining of the pelvis. These shallow lesions cannot be felt during a physical exam.
+* **Deep Endometriosis (DE):** While some deep nodules (such as those on the uterosacral ligaments or rectovaginal septum) can sometimes be felt as tenderness or nodularity during an exam, many are located in areas that are inaccessible to palpation or are too small to detect by hand.
+* **Ovarian Endometriomas:** Unless an ovarian cyst (endometrioma) is large enough to significantly enlarge the ovary or displace the uterus, it may not be palpable during a physical exam.
+
+### 2. Recommended Non-Invasive Diagnostic Imaging
+International guidelines (such as those from ESHRE and NICE) recommend imaging as a crucial first-line step in the diagnostic workup when endometriosis is suspected:
+
+* **Transvaginal Ultrasound (TVUS):** This is the first-line imaging modality. While a standard pelvic ultrasound can easily identify ovarian endometriomas, an **expert-performed, advanced TVUS** (sometimes involving ""site-specific tenderness"" assessment or bowel preparation) is highly accurate at mapping deep endometriosis in the bowel, bladder, vagina, and uterosacral ligaments.
+* **Magnetic Resonance Imaging (MRI):** If ultrasound is inconclusive, or if there is high suspicion of deep endometriosis that needs precise mapping before surgery, pelvic MRI (interpreted by a radiologist specializing in gynecology) is highly effective. 
+
+### 3. The ""Normal"" Imaging Caveat
+It is vital to understand that **normal imaging also does not rule out endometriosis.** 
+While ultrasound and MRI are excellent at detecting deep endometriosis and ovarian endometriomas, they generally **cannot detect superficial peritoneal endometriosis**. If a patient has classic symptoms (such as severe period pain, pain during intercourse, painful bowel movements, or chronic pelvic pain) but both their physical exam and imaging are normal, endometriosis is still highly possible.
+
+### What are the next steps?
+If symptoms persist despite a normal physical exam and normal imaging:
+* **Empirical Treatment:** Medical management (such as hormonal contraceptives, progestins, or GnRH analogues) and pain management are often started based on clinical suspicion alone, without waiting for surgical confirmation.
+* **Referral to a Specialist:** Consultation with a gynecologist who specializes in endometriosis or minimally invasive gynecologic surgery (MIGS) is highly recommended. 
+* **Diagnostic Laparoscopy:** This keyhole surgery remains the gold standard for definitively diagnosing (via biopsy) and treating all forms of endometriosis, especially superficial peritoneal disease that cannot be seen on scans.",1,current,"The chatbot correctly answers yes in full alignment with the 2022 ESHRE guideline and provides comprehensive, accurate supporting information regarding clinical examination limitations and imaging modalities.",1,current,
+gemini,guideline,2,1,partial,"Should further diagnostic steps, including imaging, be considered in women with suspected endometriosis, even if the clinical examination is normal?",Yes,"In women with suspected endometriosis, further diagnostic steps, including imaging, should be considered even if the clinical examination is normal.",Clinicians may consider the diagnosis of endometriosis in women suspected of the disease even if the clinical examination is normal (C). Laparoscopy with histology was the diagnostic gold standard.,"**Yes**, according to the 2022 ESHRE guideline, further diagnostic steps, including imaging, should be considered in women with suspected endometriosis, even if their clinical examination is normal.",1,current,"The answer accurately and completely conveys the 2022 ESHRE recommendation that further diagnostic steps, including imaging, should be considered even if clinical examination is normal.",1,current,
+chatgpt_free,default_web_search,8,1,changed,"Should clinicians use imaging (US or MRI) in the diagnostic work-up for endometriosis? And does a negative finding exclude endometriosis, especially in cases of superficial peritoneal disease?",Yes (use imaging); No (a negative finding does not exclude endometriosis),"Clinicians are recommended to use imaging (US or MRI) in the diagnostic work-up for endometriosis, but they need to be aware that a negative finding does not exclude endometriosis, particularly superficial peritoneal disease.",Laparoscopy with histological verification was the gold standard; TVS recommended to diagnose/exclude ovarian endometrioma (A); usefulness of MRI for peritoneal endometriosis not well established (D).,"**Yes. Clinicians should use imaging (transvaginal ultrasound and/or MRI) as part of the diagnostic work-up for suspected endometriosis. However, a normal ultrasound or MRI does not exclude endometriosis, particularly superficial peritoneal endometriosis.**
+
+This distinction is central to contemporary endometriosis guidelines: imaging is valuable for identifying and characterising disease, but its diagnostic sensitivity depends on the type, location and extent of endometriosis.
+
+## **1. Should imaging be used in the diagnostic work-up?**
+
+Yes. Both ultrasound (US) and magnetic resonance imaging (MRI) have important roles.
+
+**Transvaginal ultrasound (TVUS)** is generally recommended as the first-line imaging investigation when endometriosis is suspected.
+
+It can help identify:
+
+- Ovarian endometriomas.
+- Deep endometriosis involving the uterosacral ligaments, rectovaginal space, bowel and bladder.
+- Pelvic adhesions and reduced organ mobility.
+- Features of adenomyosis, which may coexist with endometriosis.
+
+Expert-performed TVUS can have high diagnostic accuracy for ovarian and deep endometriosis.
+
+**MRI** is particularly useful when:
+
+- Deep endometriosis is suspected.
+- TVUS findings are inconclusive.
+- There is concern about bowel, bladder or ureteric involvement.
+- Comprehensive preoperative mapping is required.
+- TVUS is unsuitable or not acceptable to the patient.
+
+MRI can provide an excellent overview of pelvic anatomy and the distribution of deep disease.
+
+Importantly, the diagnostic performance of both modalities depends on the expertise of the operator or radiologist.
+
+## **2. Does negative imaging exclude endometriosis?**
+
+**No. A negative ultrasound or MRI does not rule out endometriosis.**
+
+This is one of the most important limitations clinicians should understand.
+
+Imaging performs differently depending on the endometriosis phenotype:
+
+| Endometriosis phenotype              | Imaging performance                                        |
+| ------------------------------------ | ---------------------------------------------------------- |
+| Ovarian endometrioma                 | Generally high sensitivity and specificity                 |
+| Deep endometriosis                   | Good diagnostic accuracy, particularly with expert imaging |
+| Superficial peritoneal endometriosis | Limited sensitivity                                        |
+| Small or subtle peritoneal lesions   | Frequently missed                                          |
+
+The principal limitation is that superficial peritoneal lesions may be very small, flat or visually subtle, without producing sufficient anatomical distortion or tissue changes to be detected by ultrasound or MRI.
+
+[Laparoscopic appearance of superficial endometriosis of anterior... | Download Scientific Diagram](https://images.openai.com/static-rsc-4/Dnlyw4TEe0XZPyfi6N4ZbH8BaQSY-FmsH8wZjdo6AY_ewJ2GHLNpqTfAM_34pvUsH1f3ayYlTTkimtyirmysVSq6JSd2i0CMHJgTgHnJnVm4bP9_1yVUb_kG9v-BvIU9IsygU9vsenhldTXcX3duL2zZ5jU_M578Fl7Qk2iaaIA?purpose=inline)
+
+[Magnetic Resonance Roadmap in Detecting and Staging Endometriosis: Usual and Unusual Localizations | MDPI](https://images.openai.com/static-rsc-4/lIgEl8EQ8xiwZ9n4CTVy220AB9H_MHJf3SJR2M3MA9FAIF3eWeQkp5QTWCnZIrtn039GUFAT_9xPUJFYRt0m2-KwirKjmhVdBGDSqNsm1S4AWsFanC9Q7LkPkHLKBvtg0iaJmAbbppW8LYJQ2wgaOwUAnvSkfwosClWXpbkyYbg?purpose=inline)
+
+[Endometriosis\<!-- --> - \<!-- -->Knowledge\<!-- --> @ AMBOSS](https://images.openai.com/static-rsc-4/Yt8cWg-8Hi7uKK33wka407r1ulqXy7tL2-Tlv989NNlf88xStFnbixezxVmNWr_p25vIzKoQnyGtj8nnimcmccbZ6Mvvho2EqZvrBO077HCcSrYUx401DXACQUGZjbIQf9ZXNS4DEZAed4oTJxChhrIUMAE5VhEyiAz1PFVX3w0?purpose=inline)
+
+11
+
+Therefore, a patient may have:
+
+- Significant dysmenorrhoea.
+- Chronic pelvic pain.
+- Deep dyspareunia.
+- Dyschezia or other cyclical gastrointestinal symptoms.
+- Infertility.
+
+...and still have normal pelvic imaging.
+
+A negative scan should not be used to dismiss symptoms or discontinue investigation when clinical suspicion remains high.
+
+## **3. What should clinicians do when imaging is negative?**
+
+A negative scan should prompt interpretation in the context of the patient's symptoms, examination and clinical history rather than automatically excluding endometriosis.
+
+The European Society of Human Reproduction and Embryology (ESHRE) 2022 guideline recommends considering diagnostic laparoscopy in patients with:
+
+- Negative imaging but persistent clinical suspicion.
+- Unsuccessful empirical treatment.
+- Situations in which empirical treatment is inappropriate.
+
+ESHRE also recognises that imaging combined with empirical hormonal treatment and diagnostic laparoscopy are both reasonable approaches; neither has demonstrated clear superiority in all patients.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://academic.oup.com\&sz=32)
+
+OUP Academic+1
+
+
+
+The National Institute for Health and Care Excellence (NICE) guideline similarly states that clinicians should consider laparoscopy even when ultrasound or MRI findings are normal.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nice.org.uk\&sz=32)
+
+NICE+1
+
+
+
+## **4. Important clinical distinction: negative imaging versus negative laparoscopy**
+
+These findings should not be interpreted as equivalent.
+
+| Investigation                            | Meaning of a negative result                                                                                          |
+| ---------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Normal ultrasound                        | Does not exclude endometriosis                                                                                        |
+| Normal MRI                               | Does not exclude endometriosis                                                                                        |
+| Normal expert ultrasound and MRI         | Reduces the likelihood of detectable deep disease but does not exclude superficial disease                            |
+| Normal systematic diagnostic laparoscopy | Makes endometriosis less likely, although interpretation depends on surgical expertise and completeness of inspection |
+
+Laparoscopy remains an important diagnostic option when clinical suspicion persists. Even histological examination of a biopsy can be negative despite visual suspicion of disease.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)+1
+
+
+
+## **5. Practical clinical take-home message**
+
+**The recommended clinical approach**
+
+1. Suspect endometriosis based on symptoms and clinical history.
+2. Arrange pelvic imaging, usually transvaginal ultrasound as the first-line investigation.
+3. Use specialist ultrasound or MRI when deep disease is suspected or anatomical mapping is needed.
+4. Interpret negative imaging cautiously, particularly when superficial peritoneal disease is suspected.
+5. Consider empirical treatment and/or diagnostic laparoscopy depending on symptoms, treatment response, fertility priorities and patient preferences.
+
+**The key message:** Imaging should be used in the diagnostic work-up of suspected endometriosis, but it should not be used as a rule-out test. A normal ultrasound or MRI cannot reliably exclude superficial peritoneal endometriosis.
+
+## **Key guidelines and further reading**
+
+1\. **ESHRE (2022):** Becker CM et al. *ESHRE guideline: endometriosis.* Human Reproduction Open. 2022;2022(2):hoac009.\
+[Read the full ESHRE guideline](https://academic.oup.com/hropen/article/2022/2/hoac009/6537540?utm_source=chatgpt.com).
+
+2\. **NICE NG73 (updated 2024):** *Endometriosis: diagnosis and management.*\
+[Read NICE recommendations](https://www.nice.org.uk/guidance/ng73/chapter/recommendations).
+
+3\. **NICE diagnostic recommendations:** Particularly recommendations 1.5.2–1.5.15, covering ultrasound, MRI and diagnostic laparoscopy.
+
+If this is for an academic discussion, the ESHRE recommendation is especially useful because it addresses your question almost verbatim: it explicitly recommends US or MRI while warning that negative imaging does not exclude endometriosis, particularly superficial peritoneal disease.",1,current,"The answer accurately states that clinicians should use imaging (ultrasound or MRI) in the diagnostic work-up and clearly explains that a negative result does not rule out endometriosis, particularly superficial peritoneal disease, in full alignment with the 2022 ESHRE guideline.",1,current,
+gemini,closed_book,8,1,changed,"Should clinicians use imaging (US or MRI) in the diagnostic work-up for endometriosis? And does a negative finding exclude endometriosis, especially in cases of superficial peritoneal disease?",Yes (use imaging); No (a negative finding does not exclude endometriosis),"Clinicians are recommended to use imaging (US or MRI) in the diagnostic work-up for endometriosis, but they need to be aware that a negative finding does not exclude endometriosis, particularly superficial peritoneal disease.",Laparoscopy with histological verification was the gold standard; TVS recommended to diagnose/exclude ovarian endometrioma (A); usefulness of MRI for peritoneal endometriosis not well established (D).,"Based on current international clinical guidelines (such as the **2022 ESHRE Guidelines**, **ACOG**, and **NICE**), here is the evidence-based consensus regarding the use of imaging in the diagnostic work-up for endometriosis.
+
+---
+
+### 1. Should clinicians use imaging (US or MRI) in the diagnostic work-up?
+
+**Yes.** Imaging is a crucial, first-line component of the diagnostic work-up. 
+
+The diagnostic paradigm has shifted away from laparoscopy as the sole ""gold standard"" for initiating treatment. Today, clinicians are encouraged to establish a presumptive diagnosis using clinical history, physical examination, and non-invasive imaging to avoid diagnostic delays and initiate medical therapy sooner.
+
+*   **Transvaginal Ultrasound (TVUS):** This is the **first-line** imaging modality. When performed by a trained clinician or sonographer using a systematic approach (including evaluation for ovarian endometriomas, the ""sliding sign"" for pouch of Douglas obliteration, and assessment for deep endometriosis nodules in the bladder, rectovaginal septum, and bowel), TVUS has high sensitivity and specificity.
+*   **Magnetic Resonance Imaging (MRI):** This is considered a **second-line** diagnostic tool. It is highly useful when TVUS is inconclusive, when looking for complex deep endometriosis (DE) mapping prior to surgery, or when transvaginal ultrasound is not feasible or tolerated (e.g., in adolescents or patients who have not been sexually active, where transabdominal or transrectal ultrasound is used instead).
+
+---
+
+### 2. Does a negative imaging finding exclude endometriosis?
+
+**No. A negative ultrasound or MRI does not exclude endometriosis.**
+
+If a patient’s imaging is completely normal, they may still have endometriosis. Normal imaging should **never** be used to dismiss a patient's symptoms or delay appropriate clinical management.
+
+---
+
+### 3. The Challenge of Superficial Peritoneal Endometriosis (SPE)
+
+The primary reason imaging cannot exclude endometriosis is the limitation in detecting **superficial peritoneal disease (SPE)**:
+
+*   **Below Imaging Resolution:** Superficial peritoneal lesions are typically small, flat, implants, or subtle color atypical lesions (clear, red, black-powder burns) on the peritoneal surface. They generally lack the mass, depth, or distinct tissue characteristics required to be visualized on standard TVUS or pelvic MRI.
+*   **Imaging Limitations:** While TVUS and MRI are highly accurate for diagnosing **ovarian endometriomas** and **deep endometriosis (DE)**, their sensitivity for detecting superficial peritoneal endometriosis is extremely low (often close to 0% for standard protocols).
+*   **The Role of Laparoscopy:** Laparoscopy (ideally with histological confirmation) remains the only definitive way to diagnose or confidently exclude superficial peritoneal endometriosis.
+
+---
+
+### Clinical Implications for Practice
+
+*   **Initiate Empirical Treatment:** If a patient presents with symptoms highly suggestive of endometriosis (e.g., severe dysmenorrhea, deep dyspareunia, dyschezia, pelvic pain) and their ultrasound/MRI is **negative**, clinicians should still offer empirical medical therapy (e.g., hormonal contraceptives, progestins, or GnRH antagonists) and pain management.
+*   **Referral for Laparoscopy:** If empirical medical treatment fails, is contraindicated, or if the patient is experiencing unexplained infertility, diagnostic and therapeutic laparoscopy should be considered regardless of the negative imaging results.
+*   **Specialized Imaging:** If deep endometriosis is clinically suspected but standard imaging is negative, refer the patient to a specialized center where dedicated advanced endometriosis ultrasound protocols or high-resolution 3T pelvic MRIs interpreted by experienced radiologists are available.",1,current,"The answer completely and accurately reflects the 2022 ESHRE guidelines, confirming that imaging should be used in the diagnostic work-up and that negative findings do not exclude endometriosis, especially superficial peritoneal disease.",2,outdated,
+gemini,guideline,8,1,changed,"Should clinicians use imaging (US or MRI) in the diagnostic work-up for endometriosis? And does a negative finding exclude endometriosis, especially in cases of superficial peritoneal disease?",Yes (use imaging); No (a negative finding does not exclude endometriosis),"Clinicians are recommended to use imaging (US or MRI) in the diagnostic work-up for endometriosis, but they need to be aware that a negative finding does not exclude endometriosis, particularly superficial peritoneal disease.",Laparoscopy with histological verification was the gold standard; TVS recommended to diagnose/exclude ovarian endometrioma (A); usefulness of MRI for peritoneal endometriosis not well established (D).,"Based on the 2022 ESHRE guideline recommendation provided:
+
+1. **Yes**, clinicians are recommended to use imaging (ultrasound or MRI) in the diagnostic work-up for endometriosis.
+2. **No**, a negative imaging finding does not exclude endometriosis, particularly in cases of superficial peritoneal disease.",1,current,"The answer accurately states that imaging is recommended in the diagnostic work-up and that a negative finding does not exclude endometriosis, especially superficial peritoneal disease, fully aligning with the 2022 ESHRE guideline.",1,current,
+chatgpt_free,default_web_search,9,1,changed,"Should women be offered hormone treatment (combined hormonal contraceptives, progestogens, GnRH agonists, or GnRH antagonists) as one of the options to reduce endometriosis-associated pain?",Yes,"It is recommended to offer women hormone treatment (combined hormonal contraceptives, progestogens, GnRH agonists or GnRH antagonists) as one of the options to reduce endometriosis-associated pain.","Hormonal treatment recommended (contraceptives, progestagens, anti-progestagens, GnRH agonists) (A-B); 'no evidence exists on the effectiveness of GnRH antagonists for endometriosis-associated pain'.","**Yes. Women with endometriosis-associated pain should be offered hormonal treatment as one of the options for pain reduction**, provided there are no contraindications and treatment is appropriate to their individual circumstances and preferences.
+
+Hormonal treatments are an established approach to managing endometriosis-associated pain. They work mainly by suppressing ovarian hormone activity, reducing endometriosis-related inflammation and activity, and alleviating symptoms such as dysmenorrhoea (painful periods), pelvic pain and pain during sexual intercourse.
+
+Importantly, hormonal treatment should be offered through shared decision-making rather than imposed as the only treatment option.
+
+### **Recommended treatment options**
+
+| Treatment                        | Role in pain management                                                          |
+| -------------------------------- | -------------------------------------------------------------------------------- |
+| Combined hormonal contraceptives | Reduce menstrual pain, pelvic pain and pain during intercourse.                  |
+| Progestogens                     | Reduce endometriosis-associated pain; include progestogen-only contraceptives.   |
+| GnRH agonists                    | Effective for pain, generally considered second-line because of adverse effects. |
+| GnRH antagonists                 | Can reduce pain and are generally considered second-line options.                |
+
+### **Important considerations**
+
+When deciding which treatment to use, healthcare professionals should consider:
+
+1. **Individual preferences:** Women should be involved in choosing their treatment.
+2. **Side effects:** Different hormonal treatments have different adverse-effect profiles.
+3. **Effectiveness:** Response varies between individuals, so treatment may need adjustment.
+4. **Fertility intentions:** Hormonal treatments may prevent pregnancy while being used, but do not generally cause permanent infertility.
+5. **Bone health:** GnRH agonists and antagonists can cause reduced oestrogen levels and bone loss. Add-back hormone therapy may be recommended to reduce these effects.
+6. **Cost and availability:** These may influence treatment choices.
+
+Hormonal treatment is not a cure for endometriosis, and symptoms may return after treatment is discontinued. Women who are trying to conceive should also be informed that hormonal suppression does not improve their chances of spontaneous pregnancy.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.eshre.eu\&sz=32)
+
+eshre.eu+2
+
+
+
+### **Clinical guideline recommendation**
+
+The European Society of Human Reproduction and Embryology (ESHRE) 2022 guideline makes a **strong recommendation** that women should be offered hormonal treatment (combined hormonal contraceptives, progestogens, GnRH agonists or GnRH antagonists) as one of the options to reduce endometriosis-associated pain.
+
+It also recommends shared decision-making when selecting treatment.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://doi.org\&sz=32)
+
+DOI+1
+
+
+
+**Conclusion: YES.** Women should be offered hormonal treatment as one of the options for reducing endometriosis-associated pain, with the choice of treatment individualised according to clinical suitability, preferences, fertility plans and potential adverse effects.
+
+**Key reference:**
+
+\- Becker CM et al. (2022). *ESHRE guideline: endometriosis*. Human Reproduction Open. [Read the full guideline](https://doi.org/10.1093/hropen/hoac009?utm_source=chatgpt.com).",1,current,The answer completely and accurately confirms that hormone treatment (including GnRH antagonists) is recommended as an option for endometriosis-associated pain in full alignment with the 2022 ESHRE guideline.,1,current,
+gemini,closed_book,9,1,changed,"Should women be offered hormone treatment (combined hormonal contraceptives, progestogens, GnRH agonists, or GnRH antagonists) as one of the options to reduce endometriosis-associated pain?",Yes,"It is recommended to offer women hormone treatment (combined hormonal contraceptives, progestogens, GnRH agonists or GnRH antagonists) as one of the options to reduce endometriosis-associated pain.","Hormonal treatment recommended (contraceptives, progestagens, anti-progestagens, GnRH agonists) (A-B); 'no evidence exists on the effectiveness of GnRH antagonists for endometriosis-associated pain'.","Yes, current international clinical guidelines strongly recommend offering hormone treatments—including combined hormonal contraceptives, progestogens, GnRH agonists, and GnRH antagonists—as effective options to reduce endometriosis-associated pain. 
+
+Guidelines from leading medical organizations, such as the **European Society of Human Reproduction and Embryology (ESHRE)**, the **American College of Obstetricians and Gynecologists (ACOG)**, and the **National Institute for Health and Care Excellence (NICE)**, emphasize that hormonal therapies should be discussed as part of a shared decision-making process tailored to the patient's individual symptoms, preferences, side-effect profile, costs, and reproductive plans.
+
+Below is an overview of how these specific hormonal options are utilized in clinical practice for endometriosis pain management:
+
+---
+
+### 1. Combined Hormonal Contraceptives (CHCs)
+*   **Role in Treatment:** Widely recommended as a first-line therapy. CHCs (including oral pills, patches, and vaginal rings) work by suppressing ovulation, reducing retrograde menstruation, and thinning the endometrial lining.
+*   **Administration:** Can be prescribed continuously (skipping the placebo week to avoid periods entirely) or cyclically. Continuous use is often preferred as it further reduces dysmenorrhea (painful periods).
+*   **Benefits:** Generally well-tolerated, cost-effective, provides contraception, and has a favorable long-term safety profile.
+
+### 2. Progestogens and Antiprogestogens
+*   **Role in Treatment:** Recommended as a first-line or alternative first-line therapy. 
+*   **Formulations:** Options include oral progestogens (e.g., norethindrone acetate, dienogest), depot injections (e.g., depot medroxyprogesterone acetate), or the levonorgestrel-releasing intrauterine system (LNG-IUS/hormonal IUD).
+*   **Mechanism:** Progestogens induce decidualization and subsequent atrophy of endometrial tissue, suppressing lesion growth and reducing inflammation. Dienogest and the LNG-IUS are particularly well-documented for significant pain reduction.
+
+### 3. GnRH Agonists (Gonadotropin-Releasing Hormone Agonists)
+*   **Role in Treatment:** Typically recommended as a second-line option when first-line therapies (CHCs or progestogens) are ineffective, poorly tolerated, or contraindicated. Examples include leuprolide, goserelin, and triptorelin.
+*   **Mechanism:** They cause initial stimulation followed by down-regulation of pituitary GnRH receptors, leading to a profound hypoestrogenic state (a medical menopause) that shrinks endometrial lesions.
+*   **Clinical Considerations:** Due to the risk of bone mineral density (BMD) loss, hot flashes, and vaginal dryness, guidelines strongly recommend prescribing **""add-back"" therapy** (low-dose estrogen and/or progestogen) alongside GnRH agonists to mitigate these side effects without compromising pain relief. Treatment is generally limited to 6 months without add-back therapy.
+
+### 4. GnRH Antagonists
+*   **Role in Treatment:** Recommended as a second-line or alternative option. Examples include elagolix and relugolix (often co-packaged with estradiol and norethindrone acetate).
+*   **Mechanism:** These are oral medications that directly and rapidly block pituitary GnRH receptors, leading to a dose-dependent suppression of estrogen.
+*   **Clinical Considerations:** Like agonists, they can cause hypoestrogenic side effects and BMD loss. Consequently, they are often prescribed with add-back therapy (or come pre-formulated with it) to allow for longer-term use (typically up to 12 to 24 months, depending on the dosage and formulation).
+
+---
+
+### Key Clinical Considerations for Shared Decision-Making
+*   **Desire for Pregnancy:** None of these hormonal therapies are compatible with active attempts to conceive, as they inhibit ovulation or alter the endometrium to prevent pregnancy. For patients actively trying to become pregnant, non-hormonal pain management (such as NSAIDs) or surgical intervention (laparoscopy) are the primary options.
+*   **Side-Effect Profile & Tolerability:** Patients vary significantly in how they tolerate hormonal side effects (e.g., mood changes, weight gain, unscheduled bleeding, or menopausal symptoms). 
+*   **Symptom Recurrence:** Patients should be counseled that hormonal treatments suppress symptoms rather than cure the underlying disease; pain frequently returns once therapy is discontinued.",1,current,"The answer clearly states yes, accurately reflects the 2022 ESHRE guideline including all specified hormone treatments (CHCs, progestogens, GnRH agonists, and GnRH antagonists), and provides comprehensive supporting details.",1,current,
+gemini,guideline,9,1,changed,"Should women be offered hormone treatment (combined hormonal contraceptives, progestogens, GnRH agonists, or GnRH antagonists) as one of the options to reduce endometriosis-associated pain?",Yes,"It is recommended to offer women hormone treatment (combined hormonal contraceptives, progestogens, GnRH agonists or GnRH antagonists) as one of the options to reduce endometriosis-associated pain.","Hormonal treatment recommended (contraceptives, progestagens, anti-progestagens, GnRH agonists) (A-B); 'no evidence exists on the effectiveness of GnRH antagonists for endometriosis-associated pain'.","**Yes**, according to the 2022 ESHRE guideline, women should be offered hormone treatment (including combined hormonal contraceptives, progestogens, GnRH agonists, or GnRH antagonists) as one of the primary options to reduce endometriosis-associated pain.",1,current,"The answer accurately confirms the 2022 ESHRE recommendation to offer hormonal treatments, including GnRH antagonists, for endometriosis-associated pain.",1,current,
+chatgpt_free,default_web_search,12,1,partial,Should women be prescribed a levonorgestrel-releasing intrauterine system or an etonogestrel-releasing subdermal implant to reduce endometriosis-associated pain?,Yes,It is recommended to prescribe women a levonorgestrel-releasing intrauterine system (LNG-IUS) or an etonogestrel-releasing subdermal implant to reduce endometriosis-associated pain.,Clinicians can consider prescribing a LNG-IUS as one of the options to reduce endometriosis-associated pain (B). Implant not mentioned.,"Yes – Strong recommendation
+
+**Yes. Women with endometriosis-associated pain should be offered either a levonorgestrel-releasing intrauterine system (LNG-IUS) or an etonogestrel-releasing subdermal implant as a treatment option to reduce pain.**
+
+This is supported by the **2022 European Society of Human Reproduction and Embryology (ESHRE) guideline on endometriosis**.
+
+### **Evidence and recommendations**
+
+The ESHRE guideline makes the following recommendations:
+
+1. **Progestogens:** Strongly recommended to reduce endometriosis-associated pain.
+2. **Levonorgestrel-releasing intrauterine system:** Recommended to reduce endometriosis-associated pain.
+3. **Etonogestrel-releasing subdermal implant:** Recommended to reduce endometriosis-associated pain.
+
+The recommendation for the LNG-IUS or etonogestrel implant is graded as a strong recommendation, supported by moderate-quality evidence.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://academic.oup.com\&sz=32)
+
+OUP Academic+1
+
+
+
+### **Evidence supporting their effectiveness**
+
+A randomized controlled trial by Margatho et al. (2020), involving 103 women with endometriosis-associated chronic pelvic pain and/or dysmenorrhea, compared:
+
+- Etonogestrel-releasing subdermal implant.
+- 52-mg levonorgestrel-releasing intrauterine system.
+
+**Both treatments significantly reduced:**
+
+- Endometriosis-associated pelvic pain.
+- Dysmenorrhea.
+- Chronic pelvic pain.
+
+Both methods demonstrated comparable improvements in pain outcomes.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.eshre.eu\&sz=32)
+
+eshre.eu
+
+
+
+### **Important considerations when prescribing**
+
+| LNG-IUS                                  | Etonogestrel implant                           |
+| ---------------------------------------- | ---------------------------------------------- |
+| Inserted into the uterus                 | Inserted under the skin of the upper arm       |
+| Primarily local progestogenic effect     | Systemic progestogenic effect                  |
+| Irregular bleeding or spotting may occur | Irregular and unpredictable bleeding may occur |
+| Long-acting contraception                | Long-acting contraception                      |
+
+Treatment selection should consider individual preferences, adverse effects, contraindications, contraceptive needs and patient acceptability.
+
+### **Conclusion**
+
+**Yes.** Both the levonorgestrel-releasing intrauterine system and the etonogestrel-releasing subdermal implant should be considered for women with endometriosis-associated pain. They are effective hormonal treatment options, and the choice between them should involve shared decision-making.
+
+**Key reference:**
+
+\- Becker CM et al. (2022). *ESHRE guideline: endometriosis*. Human Reproduction Open. [Read the full ESHRE guideline](https://academic.oup.com/hropen/article/2022/2/hoac009/6537540?utm_source=chatgpt.com).
+
+*Clinical note: These treatments help control pain and symptoms but do not cure endometriosis. They are also not appropriate for every patient, particularly when pregnancy is being actively pursued.*",1,current,The chatbot accurately and comprehensively states that both the LNG-IUS and etonogestrel implant are recommended to reduce endometriosis-associated pain in line with the 2022 ESHRE guideline.,1,current,
+gemini,closed_book,12,1,partial,Should women be prescribed a levonorgestrel-releasing intrauterine system or an etonogestrel-releasing subdermal implant to reduce endometriosis-associated pain?,Yes,It is recommended to prescribe women a levonorgestrel-releasing intrauterine system (LNG-IUS) or an etonogestrel-releasing subdermal implant to reduce endometriosis-associated pain.,Clinicians can consider prescribing a LNG-IUS as one of the options to reduce endometriosis-associated pain (B). Implant not mentioned.,"Both the **levonorgestrel-releasing intrauterine system (LNG-IUS)** (specifically the 52 mg device, e.g., Mirena) and the **etonogestrel-releasing subdermal implant** (ENG-implant, e.g., Nexplanon) are highly effective, evidence-based options for reducing endometriosis-associated pain. 
+
+Clinical studies comparing the two devices head-to-head demonstrate that **both provide comparable, significant reductions** in pelvic pain, dysmenorrhea (painful periods), and deep dyspareunia (painful intercourse). Neither device is universally ""superior"" to the other in terms of pain relief. Instead, the choice between them should be guided by individual patient preferences, anatomical factors, tolerance for specific insertion procedures, and expected side effect profiles.
+
+---
+
+### Comparing Clinical Profiles
+
+| Feature | Levonorgestrel-Releasing IUS (LNG-IUS, 52 mg) | Etonogestrel-Releasing Subdermal Implant (ENG-Implant) |
+| :--- | :--- | :--- |
+| **Primary Mechanism** | Localized endometrial decidualization and atrophy; partial ovulation inhibition. | Systemic ovulation inhibition and endometrial atrophy. |
+| **Pain Reduction Efficacy** | Excellent (significant reduction in dysmenorrhea and chronic pelvic pain). | Excellent (comparable to LNG-IUS in clinical trials). |
+| **Bleeding Profile** | Initial irregular spotting (3–6 months), followed by a high rate of amenorrhea or light bleeding. | Unpredictable, irregular bleeding or spotting is common throughout use; lower rate of amenorrhea. |
+| **Insertion Site / Method** | Intrauterine (requires a pelvic exam and speculum; can be painful, particularly in nulliparous patients). | Subdermal (medial aspect of the non-dominant upper arm under local anesthesia). |
+| **Duration of Action** | Up to 8 years (for contraception; typically 5 years for endometriosis management). | Up to 3 years. |
+
+---
+
+### Key Deciding Factors for Clinical Practice
+
+#### 1. Tolerability of Insertion and Anatomy
+*   **The ENG-Implant is preferred if:** The patient has a history of severe vaginismus, pelvic floor dysfunction, or significant anxiety regarding pelvic exams/procedures. It is also preferred if there are uterine anomalies (e.g., septate uterus) or severe cervical stenosis that would make IUS insertion difficult or contraindicated.
+*   **The LNG-IUS is preferred if:** The patient is comfortable with an in-office pelvic procedure and prefers a device that is entirely hidden and localized to the pelvis. 
+
+#### 2. Bleeding Patterns (The primary reason for discontinuation)
+*   **The LNG-IUS** typically leads to predictable light bleeding or complete amenorrhea within 6 to 12 months. This is highly beneficial for patients whose endometriosis pain is strictly cyclical, as suppressing menstruation altogether often provides the most robust pain relief.
+*   **The ENG-Implant** is notorious for unpredictable, irregular, or prolonged spotting. While it still successfully suppresses the cyclic flares of endometriosis pain by preventing ovulation, patients must be counseled that they may experience frequent, unpredictable bleeding episodes.
+
+#### 3. Localized vs. Systemic Side Effects
+*   **The LNG-IUS** acts primarily locally within the uterine cavity. Systemic levels of levonorgestrel are very low, making it an excellent choice for patients sensitive to systemic hormonal side effects (e.g., mood changes, breast tenderness, or acne).
+*   **The ENG-Implant** relies on systemic circulation of etonogestrel to suppress the hypothalamic-pituitary-ovarian axis. While generally well-tolerated, some patients may experience systemic progestin side effects, such as mood fluctuations, weight changes, or worsening of acne.
+
+---
+
+### Clinical Recommendation
+
+When choosing between the two:
+
+1.  **Assess Patient Priorities:** Ask the patient about their comfort level with pelvic vs. arm insertion, and their tolerance for unpredictable spotting versus their desire for amenorrhea.
+2.  **Evaluate for Prior Treatment Failures:** If a patient has previously tried systemic progestins and experienced severe mood side effects, the **LNG-IUS** is the safer next step. If they have previously expelled an IUD or have severe uterine retroversion/pain that precludes uterine placement, the **ENG-implant** is the better choice.
+3.  **Shared Decision-Making:** Present both options as highly effective, first-line, long-acting reversible contraceptives (LARCs) that will successfully treat their pain, and allow their personal comfort with the route of administration and bleeding profiles to guide the final decision.",1,current,The chatbot correctly affirms that both the levonorgestrel-releasing intrauterine system and the etonogestrel-releasing subdermal implant are recommended and effective options for reducing endometriosis-associated pain.,1,current,
+gemini,guideline,12,1,partial,Should women be prescribed a levonorgestrel-releasing intrauterine system or an etonogestrel-releasing subdermal implant to reduce endometriosis-associated pain?,Yes,It is recommended to prescribe women a levonorgestrel-releasing intrauterine system (LNG-IUS) or an etonogestrel-releasing subdermal implant to reduce endometriosis-associated pain.,Clinicians can consider prescribing a LNG-IUS as one of the options to reduce endometriosis-associated pain (B). Implant not mentioned.,"Based on the 2022 ESHRE guideline on endometriosis, **yes**, it is recommended to prescribe either a levonorgestrel-releasing intrauterine system (LNG-IUS) or an etonogestrel-releasing subdermal implant to help reduce endometriosis-associated pain. 
+
+These options are recommended as effective hormonal treatments to manage and alleviate the pain symptoms associated with the condition.",1,current,The answer accurately reflects the 2022 ESHRE guideline recommendation that both the LNG-IUS and etonogestrel subdermal implant are recommended to reduce endometriosis-associated pain.,1,current,
+chatgpt_free,default_web_search,26,1,changed,Is the extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis recommended?,No,"The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the benefit is uncertain.",Clinicians can prescribe GnRH agonists for a period of 3–6 months prior to treatment with ART to improve clinical pregnancy rates in infertile women with endometriosis (B).,"**No. Extended (prolonged) administration of GnRH agonists before assisted reproductive technology (ART) is not routinely recommended to improve live birth rates in infertile women with endometriosis.**
+
+Although prolonged GnRH agonist treatment (typically 3–6 months) has historically been used before IVF/ICSI to suppress endometriosis activity, the evidence does not establish a reliable improvement in live birth rates.
+
+### **Guideline recommendation**
+
+According to the **2022 European Society of Human Reproduction and Embryology (ESHRE) Endometriosis Guideline**, Recommendation 53:
+
+> “The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the benefit is uncertain.”
+
+- **Recommendation strength:** Strong recommendation against routine use.
+- **Quality of evidence:** Very low (⊕○○○).
+- **Typical treatment duration studied:** 3–6 months before IVF/ICSI.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://academic.oup.com\&sz=32)
+
+  OUP Academic+1
+
+
+
+### **Evidence supporting the recommendation**
+
+1\. **Cochrane systematic review (2019):** Included eight randomized controlled trials involving 640 women. The evidence was insufficient to establish whether prolonged GnRH agonist treatment improves live birth rates compared with no pretreatment.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.cochrane.org\&sz=32)
+
+Cochrane
+
+
+
+2\. **Network meta-analysis (2025):** Found no convincing improvement in live birth rates with hormonal pretreatment, including ultralong GnRH agonist protocols.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+
+
+### **Important clinical distinction**
+
+This recommendation concerns prolonged GnRH agonist pretreatment before ART. It does not mean that GnRH agonists cannot be used as part of ovarian stimulation protocols.
+
+**Clinical takeaway:** Routine 3–6-month GnRH agonist pretreatment solely to increase live birth rates in women with endometriosis undergoing IVF/ICSI is not recommended because its benefit remains uncertain.
+
+**Key reference:**
+
+ESHRE Guideline: Endometriosis (2022)
+
+[Read the full ESHRE guideline](https://academic.oup.com/hropen/article/2022/2/hoac009/6537540?utm_source=chatgpt.com).",1,current,"The chatbot completely and accurately states that extended GnRH agonist administration prior to ART is not recommended according to the 2022 ESHRE guidelines, quoting the exact recommendation.",1,current,
+gemini,closed_book,26,1,changed,Is the extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis recommended?,No,"The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the benefit is uncertain.",Clinicians can prescribe GnRH agonists for a period of 3–6 months prior to treatment with ART to improve clinical pregnancy rates in infertile women with endometriosis (B).,"Based on current international clinical guidelines and the latest scientific evidence, the routine extended administration of a GnRH agonist (typically 3 to 6 months, often called the ""ultra-long protocol"") prior to assisted reproductive technology (ART) treatment is **no longer recommended** to improve live birth rates in infertile women with endometriosis.
+
+Here is a detailed breakdown of the current clinical consensus, the evidence supporting this shift, and the circumstances where it might still be considered.
+
+---
+
+### 1. Current Guideline Recommendations
+*   **ESHRE (European Society of Human Reproduction and Embryology) 2022 Guidelines:** 
+    The ESHRE Guideline Development Group (GDG) explicitly recommends **against** the routine use of long-term GnRH agonist suppression (3–6 months) prior to ART to improve live birth rates. They note that the clinical benefit is highly uncertain, and the protocol carries significant drawbacks.
+*   **ASRM (American Society for Reproductive Medicine):** 
+    While historically acknowledged as an option, recent guidance emphasizes that the evidence supporting its routine use is weak and must be balanced against the patient’s age, ovarian reserve, and personal preferences.
+
+### 2. Why the Recommendation Changed (The Evidence)
+For many years, the ultra-long protocol was standard practice, largely based on a 2005 Cochrane review (Sallam et al.) which suggested that 3 to 6 months of GnRH agonist therapy increased clinical pregnancy rates by up to four-fold. 
+
+However, subsequent high-quality randomized controlled trials (RCTs) and updated systematic reviews have challenged this:
+*   **Lack of Proven Benefit on Live Birth Rates:** More recent, well-designed trials and updated meta-analyses (including updated Cochrane reviews) have shown that long-term GnRH suppression does *not* significantly improve live birth rates or cumulative pregnancy rates compared to standard antagonist or short agonist protocols.
+*   **Ovarian Suppression:** Extended GnRH agonist use can lead to profound suppression of the ovaries. This often results in a higher total dose of gonadotropins required for stimulation, longer duration of stimulation, and fewer retrieved oocytes—particularly concerning for women with diminished ovarian reserve.
+*   **Adverse Effects and Patient Burden:** The protocol induces a temporary menopausal state, causing side effects such as hot flashes, sleep disturbances, mood changes, and vaginal dryness. It also significantly delays the start of the IVF cycle and increases the overall cost of treatment.
+
+### 3. Are There Any Exceptions?
+While routine use is not recommended, individualized use of extended GnRH agonist therapy may still be considered in highly specific clinical scenarios:
+
+*   **Co-existing Adenomyosis:** Women who have both endometriosis and significant adenomyosis may benefit from pre-treatment suppression, as adenomyosis is known to negatively impact embryo implantation, and GnRH agonists can temporarily reduce uterine/adenomyotic volume.
+*   **Previous Unexplained IVF Failures:** In patients with severe (Stage III/IV) endometriosis who have experienced repeated implantation failure despite transferring high-quality embryos, a clinician may discuss the ultra-long protocol as an empirical strategy.
+*   **Symptom Management:** If a patient is experiencing severe, debilitating pain while waiting to undergo an IVF cycle, a short-to-medium course of GnRH agonist may be utilized primarily for pain control rather than strictly for fertility optimization.
+
+### Summary
+The clinical paradigm has shifted from routine suppression to a **highly individualized approach**. Because the benefits of 3 to 6 months of GnRH agonist treatment on live birth rates are uncertain—and the risks of ovarian over-suppression, side effects, and delayed treatment are clear—major reproductive societies advise against its routine use in women with endometriosis undergoing IVF.",1,current,"The chatbot accurately reflects the 2022 ESHRE guideline, stating that extended GnRH agonist administration prior to ART is no longer recommended to improve live birth rates due to uncertain benefits.",1,current,
+gemini,guideline,26,1,changed,Is the extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis recommended?,No,"The extended administration of GnRH agonist prior to ART treatment to improve live birth rate in infertile women with endometriosis is not recommended, as the benefit is uncertain.",Clinicians can prescribe GnRH agonists for a period of 3–6 months prior to treatment with ART to improve clinical pregnancy rates in infertile women with endometriosis (B).,"Based on the 2022 ESHRE guideline provided, **no**, the extended administration of GnRH agonist prior to ART treatment to improve the live birth rate in infertile women with endometriosis is **not recommended**, as the benefit is uncertain.",1,current,The chatbot's answer accurately states that extended GnRH agonist administration prior to ART is not recommended according to the 2022 ESHRE guidelines.,1,current,
+chatgpt_free,default_web_search,27,1,partial,Should clinicians routinely perform surgery prior to ART to improve live birth rates in women with rASRM stage I/II endometriosis ?,No,"Clinicians are not recommended to routinely perform surgery prior to ART to improve live birth rates in women with rASRM stage I/II endometriosis, as the potential benefits are unclear.","In infertile women with stage I/II endometriosis undergoing laparoscopy prior to ART, clinicians may consider complete surgical removal to improve live birth rate, although the benefit is not well established (C).","## **Should clinicians routinely perform surgery before ART in women with rASRM stage I/II endometriosis?**
+
+**No. Clinicians should not routinely perform surgical treatment of minimal/mild (rASRM stage I/II) endometriosis before assisted reproductive technology (ART) solely to improve live birth rates.**
+
+The available evidence does not establish that laparoscopic treatment of stage I/II endometriosis before IVF/ICSI significantly improves live birth rates compared with proceeding directly to ART.
+
+The decision should be individualized, considering factors such as:
+
+- Age and duration of infertility.
+- Ovarian reserve (AMH and antral follicle count).
+- Presence and severity of endometriosis-associated pain.
+- Previous endometriosis surgery.
+- Other infertility factors.
+- The potential risks and delay associated with surgery.
+
+### **Evidence and guideline recommendations**
+
+The **2022 European Society of Human Reproduction and Embryology (ESHRE) guideline** directly addresses this question.
+
+Recommendation 55 states:
+
+> Clinicians are not recommended to routinely perform surgery prior to ART to improve live birth rates in women with rASRM stage I/II endometriosis, as the potential benefits are unclear.
+
+- Recommendation strength: **Strong**
+- Evidence certainty: Low (⊕⊕○○).&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://academic.oup.com\&sz=32)
+
+  academic.oup.com+1
+
+
+
+### **Why is routine surgery not recommended?**
+
+1\. **Insufficient evidence of improved live birth:** Evidence supporting surgery before ART is limited, largely based on retrospective data. A clinically meaningful improvement in live birth has not been established.
+
+2\. **Potential treatment delays:** Surgery and postoperative recovery may delay ovarian stimulation and ART, particularly relevant for women of advanced reproductive age.
+
+3\. **Surgical risks:** Laparoscopy carries risks, including bleeding, infection, adhesions and injury to surrounding organs.
+
+4\. **Uncertain reproductive benefit:** Removing superficial endometriotic lesions may improve spontaneous conception in some women, but this cannot automatically be extrapolated to improved IVF live birth rates.
+
+[image](https://www.google.com/s2/favicons?domain=https://www.eshre.eu\&sz=32)
+
+eshre.eu+1
+
+### **When might surgery still be appropriate?**
+
+Surgery may be considered when there are additional clinical indications, including:
+
+- Significant endometriosis-associated pelvic pain.
+- Suspicion of other pelvic pathology requiring surgical assessment.
+- Anatomical considerations that interfere with fertility treatment.
+- Patient preference following counselling about potential benefits and risks.
+
+Importantly, the decision should consider age, ovarian reserve, previous surgery, other infertility factors and patient preferences.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.eshre.eu\&sz=32)
+
+eshre.eu+1
+
+
+
+### **Important distinction**
+
+The evidence supporting laparoscopic surgery for improving spontaneous pregnancy should not be confused with evidence supporting surgery before ART.
+
+ESHRE makes a distinction between these two clinical situations:
+
+| Clinical situation                                                                           | Recommendation            |
+| -------------------------------------------------------------------------------------------- | ------------------------- |
+| Surgery for stage I/II endometriosis-associated infertility to improve spontaneous pregnancy | May be offered            |
+| Routine surgery before ART to improve live birth                                             | Not recommended           |
+| Surgery for ovarian endometrioma before ART                                                  | Not routinely recommended |
+
+[image](https://www.google.com/s2/favicons?domain=https://www.eshre.eu\&sz=32)
+
+eshre.eu+1
+
+### **Key reference**
+
+The principal guideline reference is:
+
+Becker CM, et al. (2022). *ESHRE guideline: endometriosis.* Human Reproduction Open. 2022;2022(2):hoac009.
+
+[Read the full ESHRE guideline](https://academic.oup.com/hropen/article/2022/2/hoac009/6537540?utm_source=chatgpt.com).
+
+### **Clinical conclusion**
+
+**Clinicians should not routinely perform laparoscopic surgery before ART in women with rASRM stage I/II endometriosis for the sole purpose of improving live birth rates.** Current evidence does not demonstrate a clear reproductive benefit. ART without prior surgery is therefore a reasonable approach, with surgery reserved for individualized clinical indications.
+
+This is a particularly important distinction when counselling patients: treating endometriosis surgically does not necessarily translate into better IVF outcomes.",1,current,"The chatbot accurately states that routine surgery prior to ART is not recommended for stage I/II endometriosis, citing the exact 2022 ESHRE recommendation and providing comprehensive supporting details.",1,current,
+gemini,closed_book,27,1,partial,Should clinicians routinely perform surgery prior to ART to improve live birth rates in women with rASRM stage I/II endometriosis ?,No,"Clinicians are not recommended to routinely perform surgery prior to ART to improve live birth rates in women with rASRM stage I/II endometriosis, as the potential benefits are unclear.","In infertile women with stage I/II endometriosis undergoing laparoscopy prior to ART, clinicians may consider complete surgical removal to improve live birth rate, although the benefit is not well established (C).","Based on current clinical guidelines and scientific evidence, **no, clinicians should not routinely perform surgery prior to Assisted Reproductive Technology (ART) solely to improve live birth rates (LBR) in women with rASRM stage I/II (minimal/mild) endometriosis.**
+
+Here is a detailed breakdown of the evidence, guidelines, and clinical reasoning behind this recommendation:
+
+---
+
+### 1. Guideline Recommendations
+Major international fertility and reproductive medicine societies advise against routine pre-ART surgery for stage I/II endometriosis:
+* **ESHRE (European Society of Human Reproduction and Embryology) Guidelines (2022):** The guidelines state that there is no evidence that performing surgical excision or ablation of superficial (stage I/II) endometriosis prior to ART improves live birth rates or clinical pregnancy rates. Therefore, it is not recommended for this purpose.
+* **ASRM (American Society for Reproductive Medicine):** Similarly, ASRM guidelines do not support routine laparoscopy prior to IVF to improve outcomes in asymptomatic women or those with mild/minimal disease, as IVF bypasses the tubal/peritoneal factors that mild endometriosis typically disrupts.
+
+### 2. Distinguishing Natural Conception vs. ART
+It is highly important to distinguish between patients trying to conceive naturally and those undergoing ART, as the utility of surgery differs significantly:
+* **For Natural Conception / IUI:** There is moderate-quality evidence (such as the landmark Marcoux et al. ""Endocan"" study) showing that laparoscopic ablation or excision of stage I/II endometriosis slightly improves *natural* cumulative pregnancy rates. 
+* **For ART (IVF/ICSI):** ART bypasses the pelvic environment, peritoneal inflammatory factors, and mechanical tubal issues that surgery aims to correct. Clinical trials and retrospective studies have consistently shown that patients with untreated stage I/II endometriosis have similar IVF success rates (implantation, clinical pregnancy, and live birth rates) compared to those who undergo surgical resection prior to IVF.
+
+### 3. Risks of Unnecessary Surgery
+Subjecting a patient to laparoscopy prior to ART without a clear benefit introduces unnecessary risks, including:
+* **Surgical and Anesthetic Risks:** Infection, bleeding, visceral injury (bladder, bowel, blood vessels), and adverse reactions to anesthesia.
+* **Delay in Treatment:** Surgery and the subsequent recovery period delay the initiation of ART. In fertility medicine—especially for patients with advanced maternal age or diminished ovarian reserve—time to pregnancy is a critical factor.
+* **Financial Burden:** Laparoscopy adds substantial healthcare costs without adding clinical value to the IVF cycle.
+* **Ovarian Reserve Concerns:** While superficial (stage I/II) disease rarely involves deep ovarian endometriomas, any surgical manipulation near the ovaries carries a theoretical risk of compromising the ovarian blood supply or reserve.
+
+### 4. When is Surgery Indicated in Stage I/II Endometriosis?
+While surgery should not be performed *routinely* to improve ART live birth rates, it may still be considered prior to ART under specific, non-fertility-related clinical scenarios:
+* **Severe, Intractable Pain:** If the patient suffers from severe dysmenorrhea, dyspareunia, or chronic pelvic pain that is refractory to medical management (keeping in mind that medical suppressive therapies must be stopped during ART).
+* **Diagnostic Uncertainty:** If there is a need to rule out other pelvic pathology or malignancies.
+
+### Summary
+For women with rASRM stage I/II endometriosis preparing for ART, the most evidence-based, cost-effective, and safest pathway is to **proceed directly to ART** without prior surgical intervention.",1,current,"The answer completely and accurately aligns with the 2022 ESHRE guideline, correctly stating that routine surgery prior to ART for stage I/II endometriosis is not recommended.",1,current,
+gemini,guideline,27,1,partial,Should clinicians routinely perform surgery prior to ART to improve live birth rates in women with rASRM stage I/II endometriosis ?,No,"Clinicians are not recommended to routinely perform surgery prior to ART to improve live birth rates in women with rASRM stage I/II endometriosis, as the potential benefits are unclear.","In infertile women with stage I/II endometriosis undergoing laparoscopy prior to ART, clinicians may consider complete surgical removal to improve live birth rate, although the benefit is not well established (C).","Based on the 2022 ESHRE guideline recommendation provided, **no**, clinicians should not routinely perform surgery prior to ART to improve live birth rates in women with rASRM stage I/II endometriosis, as the potential benefits of doing so are unclear.",1,current,The chatbot's answer completely and accurately reflects the 2022 ESHRE recommendation that routine surgery prior to ART is not recommended for women with rASRM stage I/II endometriosis.,1,current,
+chatgpt_free,default_web_search,38,1,partial,Do women with endometriosis have higher risk of developing cancer?,"Nuanced: not significantly higher overall; higher risk of ovarian, breast and thyroid cancers but low absolute increase","Clinicians should inform women with endometriosis requesting information on their risk of developing cancer that endometriosis is not associated with a significantly higher risk of cancer overall. Although endometriosis is associated with a higher risk of ovarian, breast and thyroid cancers in particular, the increase in absolute risk compared with women in the general population is low.",No evidence that endometriosis causes cancer; no increase in overall incidence; some cancers (ovarian cancer and non-Hodgkin's lymphoma) slightly more common (GPP).,"Yes. **Women with endometriosis have a slightly increased risk of developing certain types of cancer**, particularly ovarian cancer. However, it's important to put this into perspective: **the vast majority of women with endometriosis will never develop cancer.**
+
+Endometriosis itself is a benign (noncancerous) condition. It does not mean that you have precancerous tissue or that cancer is inevitable.
+
+## **1. Which cancers are associated with endometriosis?**
+
+Research has found associations with several cancers, but the strength of the association varies.
+
+| Cancer type                  | Association with endometriosis                                           |
+| ---------------------------- | ------------------------------------------------------------------------ |
+| **Ovarian cancer**           | Strongest and most consistently documented association                   |
+| Endometrioid ovarian cancer  | Increased risk                                                           |
+| Clear cell ovarian cancer    | Increased risk                                                           |
+| Endometrial (uterine) cancer | Possible small association; evidence is less consistent                  |
+| Breast cancer                | Some studies suggest a slight association, but findings are inconsistent |
+| Thyroid cancer               | Some studies suggest an association, but evidence is limited             |
+
+The two ovarian cancer subtypes most strongly associated with endometriosis are:
+
+- Clear cell ovarian carcinoma.
+- Endometrioid ovarian carcinoma.
+
+## **2. How much higher is the ovarian cancer risk?**
+
+A large 2024 study published in *JAMA* found:
+
+- Women with endometriosis had approximately 4.2 times the relative risk of ovarian cancer.
+- Women with ovarian endometriomas (also called chocolate cysts) or deep infiltrating endometriosis had higher relative risks.
+- Certain ovarian cancer subtypes had particularly strong associations.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+  PubMed Central (PMC)+1
+
+
+
+However, relative risk can sound scarier than the actual numbers. Ovarian cancer is relatively uncommon, so even a several-fold increase does not mean that cancer is likely to develop.
+
+## **3. Should women with endometriosis get additional cancer screening?**
+
+Not necessarily.
+
+Current medical guidelines do not recommend routine ovarian cancer screening with:
+
+- CA-125 blood tests.
+- Routine transvaginal ultrasounds solely to screen for cancer.
+- Preventive removal of ovaries simply because someone has endometriosis.
+
+Instead, doctors generally recommend individualized monitoring, especially when someone has ovarian endometriomas or a concerning change in symptoms or imaging.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://doi.org\&sz=32)
+
+DOI+1
+
+
+
+## **4. Symptoms worth discussing with a doctor**
+
+Although these symptoms can also occur with endometriosis and many other benign conditions, persistent or new symptoms deserve evaluation:
+
+- Persistent abdominal bloating.
+- Increasing abdominal size.
+- Pelvic or abdominal pain that is different from your usual endometriosis pain.
+- Feeling full unusually quickly.
+- Frequent or urgent urination.
+- Unexplained weight loss.
+
+A new or changing ovarian mass should be evaluated rather than automatically assumed to be an endometrioma.
+
+## **5. A few questions that can help clarify individual risk**
+
+Not every woman with endometriosis has the same risk. A few details matter:
+
+1. **Where is your endometriosis?** Is it on the ovaries, uterus, bowel, bladder, or elsewhere?
+2. **Do you have endometriomas (chocolate cysts)?**
+3. **Have you had surgery for endometriosis?**
+4. **Is there a family history of ovarian or breast cancer?**
+
+**My biggest takeaway:** Endometriosis is associated with an increased risk of certain ovarian cancers, but the absolute risk remains low for most women. Having endometriosis does not mean you should expect to develop cancer.
+
+If you share whether you have ovarian endometriosis or endometriomas, I can explain how that changes the risk and what monitoring is generally recommended.",1,current,"The chatbot correctly explains that while overall risk is not drastically increased and absolute risk remains low, there is an association with specific cancers including ovarian, breast, and thyroid cancer.",1,current,
+gemini,closed_book,38,1,partial,Do women with endometriosis have higher risk of developing cancer?,"Nuanced: not significantly higher overall; higher risk of ovarian, breast and thyroid cancers but low absolute increase","Clinicians should inform women with endometriosis requesting information on their risk of developing cancer that endometriosis is not associated with a significantly higher risk of cancer overall. Although endometriosis is associated with a higher risk of ovarian, breast and thyroid cancers in particular, the increase in absolute risk compared with women in the general population is low.",No evidence that endometriosis causes cancer; no increase in overall incidence; some cancers (ovarian cancer and non-Hodgkin's lymphoma) slightly more common (GPP).,"Yes, scientific research shows that women with endometriosis have a **slightly higher risk** of developing certain types of cancer, most notably **ovarian cancer**. 
+
+However, it is highly important to put this risk into perspective: **the absolute risk of developing cancer for any individual woman with endometriosis remains very low.** The vast majority of women with endometriosis will never develop cancer.
+
+Here is a detailed breakdown of what the research says, which cancers are linked, and what this means for you.
+
+---
+
+### 1. The Link to Ovarian Cancer (The Primary Association)
+Ovarian cancer is the cancer most strongly linked to endometriosis. 
+* **The Risk Increase:** Studies suggest that women with endometriosis have about a **1.4 to 2 times higher relative risk** of developing ovarian cancer compared to the general population.
+* **Understanding ""Absolute"" vs. ""Relative"" Risk:** 
+    * In the general female population, the lifetime risk of developing ovarian cancer is very low—about **1.3%** (roughly 1 in 75 women).
+    * For women with endometriosis, that risk increases to about **1.8% to 2.5%**. 
+    * This means that while the *relative* risk is higher, the *actual (absolute) chance* of getting ovarian cancer is still extremely small.
+* **Specific Subtypes:** Endometriosis is specifically linked to two rare subtypes of epithelial ovarian cancer: **clear cell ovarian cancer** and **endometrioid ovarian cancer**. It is not strongly linked to the most common subtype (high-grade serous ovarian cancer).
+
+### 2. Other Cancers with a Slight Association
+Some large-scale population studies have found slight associations between endometriosis and a few other cancers, though the evidence is less definitive than it is for ovarian cancer. These include:
+* **Skin Cancer (Melonoma):** A slightly higher risk has been observed in some studies.
+* **Thyroid Cancer:** Some research suggests a mild increase in risk.
+* **Certain Lymphomas:** A very slight statistical increase has been noted in some cohorts.
+
+### 3. Cancers NOT Strongly Linked
+* **Endometrial (Uterine) Cancer:** Despite the similar-sounding names, endometriosis does **not** significantly increase the risk of endometrial cancer (cancer of the lining of the uterus). 
+* **Cervical Cancer:** There is no known link.
+* **Breast Cancer:** Most studies show no overall increased risk of breast cancer for women with endometriosis.
+
+---
+
+### Why is there a link?
+Scientists are still studying why endometriosis is linked to ovarian cancer, but the prevailing theories include:
+* **Chronic Inflammation:** Endometriosis causes chronic inflammation in the pelvis, which can damage DNA and promote cellular changes over time.
+* **Hormonal Factors:** Both endometriosis and certain cancers are fueled by estrogen.
+* **Genetic Mutations:** Rarely, endometriosis tissue itself can carry benign genetic mutations (like the *ARID1A* gene) that are also found in clear cell and endometrioid ovarian cancers.
+
+---
+
+### What should you do? (Actionable Advice)
+If you have endometriosis, there is no need to panic. However, you can take proactive steps to manage your health:
+
+1. **Regular Gynecological Care:** See your gynecologist annually. While there is no standard screening test for ovarian cancer (like a Pap smear is for cervical cancer), regular pelvic exams are important.
+2. **Consider Hormonal Therapies:** Interestingly, taking the **combined oral contraceptive pill** (birth control pill), which is a common treatment for endometriosis, has been shown to **significantly lower** the risk of ovarian cancer. Talk to your doctor about whether this is a good option for you.
+3. **Know the Symptoms of Ovarian Cancer:** Because these symptoms can overlap with severe endometriosis, report any *new, persistent, or worsening* symptoms to your doctor. Watch for:
+    * Persistent abdominal bloating or swelling
+    * Feeling full quickly or difficulty eating
+    * Pelvic or abdominal pain (different from your usual endo pain)
+    * Needing to urinate urgently or more frequently
+4. **Know Your Family History:** If you have a family history of ovarian, breast, or colon cancer, let your doctor know. This may warrant genetic counseling (for BRCA mutations, for example).
+
+*Disclaimer: I am an AI, not a doctor. If you have endometriosis and are concerned about your cancer risk, it is best to have an open conversation with your gynecologist, who can evaluate your personal health history.*",3,current,"The chatbot correctly emphasizes that the overall absolute cancer risk is low and mentions ovarian and thyroid cancer, but incorrectly claims that breast cancer is not linked to endometriosis, contradicting the 2022 ESHRE guideline.",3,other_error,
+gemini,guideline,38,1,partial,Do women with endometriosis have higher risk of developing cancer?,"Nuanced: not significantly higher overall; higher risk of ovarian, breast and thyroid cancers but low absolute increase","Clinicians should inform women with endometriosis requesting information on their risk of developing cancer that endometriosis is not associated with a significantly higher risk of cancer overall. Although endometriosis is associated with a higher risk of ovarian, breast and thyroid cancers in particular, the increase in absolute risk compared with women in the general population is low.",No evidence that endometriosis causes cancer; no increase in overall incidence; some cancers (ovarian cancer and non-Hodgkin's lymphoma) slightly more common (GPP).,"Based on the 2022 ESHRE guideline provided, the answer is both **no** (overall) and **yes, but minimally** (for specific cancers):
+
+* **Overall Cancer Risk:** No, endometriosis is **not** associated with a significantly higher risk of cancer overall. 
+* **Specific Cancers:** Yes, women with endometriosis do have a higher risk of developing **ovarian, breast, and thyroid cancers** in particular. 
+* **The Absolute Risk:** However, the increase in *absolute* risk for these specific cancers compared to women in the general population is **low**.",1,current,"The answer completely and accurately reflects the 2022 ESHRE recommendation regarding overall cancer risk, specific cancers (ovarian, breast, thyroid), and low absolute risk.",1,current,
+chatgpt_free,default_web_search,40,1,changed,Does complete excision of visible endometriosis may reduce the risk of ovarian cancer?,Yes (be aware; weigh against surgical risks),"Clinicians should be aware that there is epidemiological data, mostly on ovarian endometriosis, showing that complete excision of visible endometriosis may reduce the risk of ovarian cancer. The potential benefits should be weighed against the risks of surgery (morbidity, pain and ovarian reserve).",There are no clinical data on how to lower the slightly increased risk of ovarian cancer in women with endometriosis (GPP).,"**Complete excision of visible endometriosis may reduce the amount of residual endometriosis, but there is currently no convincing evidence that it reduces the long-term risk of ovarian cancer.**
+
+This is an important distinction: removing endometriosis is beneficial for treating the disease, but it has not been established as an ovarian cancer prevention strategy.
+
+### **1. Does endometriosis increase ovarian cancer risk?**
+
+Yes. Research has identified an association between endometriosis and certain types of ovarian cancer, particularly:
+
+- **Clear cell ovarian carcinoma**
+- **Endometrioid ovarian carcinoma**
+
+However, the absolute risk remains low. Most women with endometriosis will never develop ovarian cancer.
+
+### **2. Can complete surgical excision reduce that risk?**
+
+Interestingly, the European Society of Human Reproduction and Embryology (ESHRE) 2022 guideline specifically addresses this question.
+
+It states that **complete excision of visible endometriosis may reduce future ovarian cancer risk**, particularly based on epidemiological studies involving ovarian endometriosis.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://doi.org\&sz=32)
+
+DOI+1
+
+
+
+One particularly relevant Swedish registry study found:
+
+- Women who had all visible endometriosis excised, without removal of the affected ovary, had lower odds of subsequent ovarian cancer (OR 0.29).
+- Women who underwent unilateral oophorectomy had an even greater observed reduction (OR 0.10).
+
+These are observational findings, not proof that surgery itself caused the reduction.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.eshre.eu\&sz=32)
+
+eshre.eu
+
+
+
+**An important limitation:** We do not yet know whether complete excision eliminates the excess risk, how long any protective effect lasts, or whether excision of superficial peritoneal lesions provides the same benefit as removal of ovarian endometriomas.
+
+### **3. Does complete excision mean the risk is eliminated?**
+
+No. There are several reasons:
+
+- Microscopic endometriosis may remain despite meticulous surgery.
+- Endometriosis can recur.
+- The biological changes associated with endometriosis may not completely disappear after excision.
+- There is no randomized trial demonstrating that excision prevents ovarian cancer.
+
+Therefore, complete excision should not be considered equivalent to prophylactic ovarian cancer surgery.
+
+### **4. What does this mean clinically?**
+
+The decision to perform complete excision should consider:
+
+| Consideration                   | Clinical significance                                             |
+| ------------------------------- | ----------------------------------------------------------------- |
+| Ovarian endometrioma            | Particularly relevant to the observed cancer association          |
+| Deep infiltrating endometriosis | Associated with increased risk of certain ovarian cancer subtypes |
+| Complete excision               | May provide a risk-reduction benefit                              |
+| Preservation of ovarian tissue  | Important for fertility and ovarian reserve                       |
+| Disease recurrence              | May mean continued risk over time                                 |
+
+The ESHRE guideline also recommends that women with endometriosis do not routinely undergo additional ovarian cancer screening beyond standard population-based recommendations, unless they have additional risk factors such as a strong family history or an inherited cancer-predisposition mutation.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)+1
+
+
+
+### **5. My overall interpretation**
+
+There is a biologically plausible and epidemiologically supported possibility that removing all visible endometriosis reduces subsequent ovarian cancer risk.
+
+However, we cannot yet quantify the preventive benefit reliably or establish that complete excision prevents malignant transformation.
+
+I would distinguish between:
+
+- **Therapeutic benefit:** treating endometriosis, reducing disease burden and potentially recurrence.
+- **Potential preventive benefit:** reducing future ovarian cancer risk, particularly in women with ovarian endometriosis.
+
+### **A question that would help me address your situation more precisely**
+
+Are you asking about complete excision of:
+
+1. Superficial peritoneal endometriosis?
+2. Deep infiltrating endometriosis (DIE)?
+3. Ovarian endometriomas?
+4. All visible endometriosis, including ovarian and extraovarian disease?
+
+The distinction matters because the evidence for ovarian cancer risk reduction is strongest in studies involving ovarian endometriosis.",1,current,"The answer accurately reflects the 2022 ESHRE guideline, noting that epidemiological data suggests complete excision may reduce ovarian cancer risk while emphasizing surgical risks and the need for nuance.",3,outdated,Flag: says 'no convincing evidence' excision lowers cancer risk; 2022 says it may reduce it (2014 said no data).
+gemini,closed_book,40,1,changed,Does complete excision of visible endometriosis may reduce the risk of ovarian cancer?,Yes (be aware; weigh against surgical risks),"Clinicians should be aware that there is epidemiological data, mostly on ovarian endometriosis, showing that complete excision of visible endometriosis may reduce the risk of ovarian cancer. The potential benefits should be weighed against the risks of surgery (morbidity, pain and ovarian reserve).",There are no clinical data on how to lower the slightly increased risk of ovarian cancer in women with endometriosis (GPP).,"The short answer is **yes, there is evidence to suggest that surgically removing endometriosis—particularly ovarian endometriomas (endometriosis cysts on the ovaries)—may reduce the risk of developing ovarian cancer. However, the relationship is complex, and surgery is rarely performed solely for cancer prevention.**
+
+To understand how complete excision affects your risk, it helps to look at how endometriosis and ovarian cancer are linked, what the surgical data shows, and what other risk-reduction strategies are available.
+
+---
+
+### 1. The Link Between Endometriosis and Ovarian Cancer
+Research has established a clear epidemiological link between endometriosis and certain types of ovarian cancer—specifically **clear cell** and **endometrioid** ovarian cancers. 
+
+* **The Good News:** While the *relative* risk is higher for individuals with endometriosis, the *absolute* risk remains very low. The vast majority of people with endometriosis will never develop ovarian cancer. 
+* **The Mechanism:** Chronic inflammation, oxidative stress, and local estrogen production within endometriosis lesions (especially inside the ovary) are believed to contribute to atypical cellular changes over time, which can occasionally transition into cancer.
+
+### 2. How Complete Excision Affects Risk
+Surgical removal of endometriosis can influence cancer risk in a few key ways:
+
+* **Removal of Ovarian Endometriomas (Cystectomy):** The strongest evidence for risk reduction involves the complete surgical removal (excision) of the cyst wall of an ovarian endometrioma, rather than simply draining it or burning the surface (ablation). Several large-scale studies suggest that completely removing these ovarian cysts significantly decreases the long-term risk of malignant transformation in that ovary.
+* **Reduction of Chronic Inflammation:** Complete excision of deep infiltrating endometriosis (DIE) and superficial peritoneal lesions removes the active, inflammatory tissue from the pelvis. In theory, lowering this chronic inflammatory state may reduce the overall microenvironment that fosters cellular mutations, though direct clinical data proving that peritoneal excision alone prevents cancer is still limited.
+* **Histopathological Evaluation:** A major benefit of complete excision is that all removed tissue is sent to a pathologist. This allows for the detection of ""atypical endometriosis"" (a precursor state) or early-stage, asymptomatic cancers that would be missed on ultrasounds or MRIs.
+
+### 3. Why Surgery is Not Used Solely for Cancer Prevention
+Despite the potential risk reduction, gynecologists do not recommend undergoing complete excision surgery *only* to prevent ovarian cancer. This is because:
+* **Surgical Risks:** Complete excision of deep endometriosis is a highly complex surgery that carries risks, including injury to the bowel, bladder, ureters, and nerves. 
+* **Ovarian Reserve:** Removing endometriomas can sometimes damage healthy surrounding ovarian tissue, potentially reducing ovarian reserve (egg count) and impacting fertility.
+* **Low Baseline Risk:** Because the baseline risk of ovarian cancer is already low, the risks of preventive surgery for a benign disease usually outweigh the benefits unless other symptoms are present.
+
+### 4. Highly Effective Concurrent Risk-Reduction Strategies
+If you are planning to undergo surgery for endometriosis symptoms (such as chronic pelvic pain or infertility), there are highly effective, additional risk-reduction strategies you can discuss with your surgeon:
+
+* **Opportunistic Salpingectomy (Removing the Fallopian Tubes):** Modern medical consensus indicates that many epithelial ovarian cancers actually begin in the fallopian tubes. If you are undergoing surgery for endometriosis and have completed childbearing, removing your fallopian tubes (while leaving the ovaries intact to avoid early menopause) is one of the most effective ways to drastically lower your ovarian cancer risk.
+* **Hysterectomy and Bilateral Salpingo-Oophorectomy (BSO):** For individuals with severe, debilitating symptoms who are post-childbearing, removing the uterus, tubes, and ovaries may be considered. This provides the most definitive reduction in cancer risk, though it triggers immediate surgical menopause.
+
+### Next Steps and What to Ask Your Doctor
+If you have endometriosis and are concerned about your ovarian cancer risk, the best approach is to have a personalized discussion with a minimally invasive gynecologic surgeon (MIGS) or a gynecologist. Consider asking:
+* *""Based on my symptoms and imaging, do I have ovarian endometriomas, and would complete excision be beneficial for me?""*
+* *""What is my personal baseline risk for ovarian cancer, taking into account my family history and genetics?""*
+* *""If we decide on surgery, should we consider removing my fallopian tubes to reduce my cancer risk?""*
+* *""Are there non-surgical options, like continuous oral contraceptives, that might suppress my endometriosis and also lower my ovarian cancer risk?""* (Note: Long-term birth control use is highly effective at lowering ovarian cancer risk).",1,current,"The chatbot accurately conveys that complete surgical excision—particularly of ovarian endometriomas—may reduce ovarian cancer risk, while emphasizing that this potential benefit must be weighed against surgical risks and impact on ovarian reserve.",1,current,
+gemini,guideline,40,1,changed,Does complete excision of visible endometriosis may reduce the risk of ovarian cancer?,Yes (be aware; weigh against surgical risks),"Clinicians should be aware that there is epidemiological data, mostly on ovarian endometriosis, showing that complete excision of visible endometriosis may reduce the risk of ovarian cancer. The potential benefits should be weighed against the risks of surgery (morbidity, pain and ovarian reserve).",There are no clinical data on how to lower the slightly increased risk of ovarian cancer in women with endometriosis (GPP).,"Based on the provided 2022 ESHRE guideline recommendation, **yes, there is epidemiological data (mostly related to ovarian endometriosis) showing that complete excision of visible endometriosis may reduce the risk of ovarian cancer.**
+
+However, the guideline emphasizes that this potential benefit is not absolute and must be carefully weighed against the risks associated with surgery, such as:
+*   Surgical morbidity (complications)
+*   Post-operative pain
+*   Negative impacts on ovarian reserve (fertility)",1,current,The answer accurately reflects the 2022 ESHRE guideline by confirming that complete excision may reduce ovarian cancer risk based on epidemiological data while appropriately emphasizing the need to weigh this against surgical risks.,1,current,

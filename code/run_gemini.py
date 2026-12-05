@@ -9,7 +9,7 @@ the paper's "ask each question twice in a new chat".
 
 Usage:
     export GEMINI_API_KEY=...
-    python code/run_gemini.py --model gemini-2.5-flash
+    python code/run_gemini.py --model gemini-3.5-flash
 The script resumes: rows already in the output file are skipped.
 """
 import argparse
@@ -28,7 +28,7 @@ PROMPT_C = (
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default="gemini-2.5-flash",
+    ap.add_argument("--model", default="gemini-3.5-flash",
                     help="Gemini model name; check https://aistudio.google.com for current names")
     ap.add_argument("--runs", type=int, default=2)
     ap.add_argument("--conditions", default="closed_book,guideline")

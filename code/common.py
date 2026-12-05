@@ -29,8 +29,10 @@ def gemini_client():
         from google import genai  # pip install google-genai
     except ImportError as e:
         raise SystemExit("Install the SDK first: pip install google-genai") from e
-    if not (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")):
-        raise SystemExit("Set GEMINI_API_KEY (get a free key at https://aistudio.google.com/apikey).")
+    use_vertex = os.environ.get("GOOGLE_GENAI_USE_VERTEXAI", "").lower() in ("true", "1")
+    if not use_vertex and not (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")):
+        raise SystemExit("Set GEMINI_API_KEY (free key: https://aistudio.google.com/apikey), "
+                         "or use Vertex AI: GOOGLE_GENAI_USE_VERTEXAI=true, GOOGLE_CLOUD_PROJECT, GOOGLE_CLOUD_LOCATION.")
     return genai.Client()
 
 

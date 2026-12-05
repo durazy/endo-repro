@@ -1,0 +1,2 @@
+source,condition,qid,run,reason
+chatgpt_free,default_web_search,34,2,Collection error: saved text is ChatGPT's answer to Q33 (question pasted into wrong chat).

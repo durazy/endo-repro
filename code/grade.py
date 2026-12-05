@@ -2,12 +2,12 @@
 
 The original study used one experienced gynecologist. We have none, so a separate Gemini call
 acts as the grader, checking each answer against the ESHRE 2022 recommendation (answer key).
-A random sample is exported for hand-checking (see --audit).
+Hand review of selected answers lives in results/human_review.csv (applied by analyze.py).
 
 Usage:
-    python code/grade.py --judge-model gemini-2.5-pro
+    python code/grade.py --judge-model gemini-3.7-flash
 Inputs : results/gemini_answers.csv and data/chatgpt_answers.csv (rows with an answer)
-Outputs: results/graded.csv, results/audit_sample.csv
+Outputs: results/graded.csv
 """
 import argparse
 import json
@@ -58,7 +58,7 @@ def load_answers() -> pd.DataFrame:
             if "web_search" not in cd.columns:
                 cd["web_search"] = ""
             cd = cd.assign(source="chatgpt_free", model=cd["model_shown"].fillna("unknown"),
-                           condition="closed_book", timestamp=cd["date"])
+                           condition="default_web_search", timestamp=cd["date"])
             frames.append(cd[["source", "model", "condition", "qid", "run", "timestamp", "answer", "web_search"]])
     if not frames:
         raise SystemExit("No answers found. Run code/run_gemini.py and/or fill data/chatgpt_answers.csv.")
@@ -67,9 +67,8 @@ def load_answers() -> pd.DataFrame:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--judge-model", default="gemini-2.5-pro")
+    ap.add_argument("--judge-model", default="gemini-3.7-flash")
     ap.add_argument("--sleep", type=float, default=4.0)
-    ap.add_argument("--audit", type=float, default=0.25, help="fraction exported for hand-checking")
     args = ap.parse_args()
 
     qs = load_questions().set_index("qid")
@@ -100,12 +99,7 @@ def main():
         pd.concat([prev, pd.DataFrame(rows)], ignore_index=True).to_csv(out_path, index=False)
         time.sleep(args.sleep)
 
-    graded = pd.read_csv(out_path)
-    sample = graded.sample(frac=args.audit, random_state=0).copy()
-    sample["human_grade"] = ""
-    sample["human_label"] = ""
-    sample.to_csv(RESULTS / "audit_sample.csv", index=False)
-    print(f"Graded {len(graded)} answers -> {out_path}; audit sample ({len(sample)}) -> results/audit_sample.csv")
+    print(f"Graded {len(pd.read_csv(out_path))} answers -> {out_path}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,5 @@
+setting,n,grade1,grade2,grade3,grade4,pct_grade1,ci_low,ci_high,reproducibility_pct,repro_n,outdated_answers
+"Paper: ChatGPT free, 2023",40,27,7,6,0,67.5,52.0,79.9,70.0,40,
+chatgpt_free (default_web_search),40,39,0,1,0,97.5,87.1,99.6,100.0,39,1.0
+gemini (closed_book),40,37,2,1,0,92.5,80.1,97.4,97.5,40,1.0
+gemini (guideline),40,40,0,0,0,100.0,91.2,100.0,100.0,40,0.0
